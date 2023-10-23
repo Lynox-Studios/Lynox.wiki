@@ -2,4 +2,4 @@
 
 Welcome to the Lynox wiki!
 
-#SEF
+[SEF](https://github.com/PratyushKing/Lynox/wiki/SEF)
