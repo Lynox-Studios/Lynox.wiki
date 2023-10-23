@@ -1,4 +1,4 @@
-#lynoxOS
+# lynoxOS
 
 Welcome to the Lynox wiki!
 
