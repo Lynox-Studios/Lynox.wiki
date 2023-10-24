@@ -13,7 +13,7 @@ Somethings to know:
 - Huge thanks to the cosmos community that allows this project to be written.
 
 Building:
-- You must have Cosmos DevKit which as of right now is this (https://github.com/jwoff78/Cosmos) {Thanks to jwoff78/ProfessorDJ} version thats used to to build this project. It's a stable kit so it will not change atleast for a while.
+- You must have Cosmos DevKit which as of right now is [my fork of the project](https://github.com/jwoff78/Cosmos) which is a stable version thats used to to build this project. It's a stable kit so it will not change atleast for a while.
 - You must have basic requirements like Visual Studio 2022 and a cloned copy of this repository (`git clone [the URL of repo]`) followed by free version of VMWare to build.
 - You must have common sense and brains to execute and debug.
 
